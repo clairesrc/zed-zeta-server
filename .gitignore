@@ -1,5 +1,6 @@
 unsloth_compiled_cache/
 tmp-test-runs/
+result/
 
 # Created by https://www.toptal.com/developers/gitignore/api/macos,linux,windows,archives,images,video,vim
 # Edit at https://www.toptal.com/developers/gitignore?templates=macos,linux,windows,archives,images,video,vim
@@ -125,7 +126,8 @@ tmp-test-runs/
 .LSOverride
 
 # Icon must end with two \r
-Icon
+Icon
+
 
 # Thumbnails
 ._*

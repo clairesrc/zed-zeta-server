@@ -1,3 +1,4 @@
+import os
 import uuid
 from fastapi import FastAPI, Request
 import asyncio
@@ -9,8 +10,11 @@ from pydantic import BaseModel
 
 print = rich_print
 
+OLLAMA_HOST = os.getenv("OLLAMA_HOST", "localhost")
+OLLAMA_PORT = os.getenv("OLLAMA_PORT", "11434")  # default port
+
 # ollama server locally:
-OPENAI_COMPAT_V1_COMPLETIONS_URL = "http://localhost:11434/v1/completions"
+OPENAI_COMPAT_V1_COMPLETIONS_URL = f"http://{OLLAMA_HOST}:{OLLAMA_PORT}/v1/completions"
 #
 # vllm locally (default port is 8000):
 # OPENAI_COMPAT_V1_COMPLETIONS_URL = "http://localhost:8000/v1/completions"
